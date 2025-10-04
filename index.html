@@ -10,15 +10,60 @@
 <body>
     <nav>
         <p>68070145</p>
-        <h2>ITF Website</h2>
+        <h2>🌠 ITF Website 🌠</h2>
         <p>Week 14</p>
     </nav>
-    <div>
+    <div class="header">
+        <script src="script.js"></script>
+        <img src="ITFLab_res14/jwg3gw87s6b41.png" alt="Logo">
+        <div class="text">
+            <h1><b>ITF Simple Bank</b></h1>
+            <p>Welcome to my frist HTML + CSS + JS Website!</p>
+        </div>
+    </div>
+    <div class="Body">
+        <h2><b>Account OverView</b></h2>
+        <div class="account-info">
+            <img src="ITFLab_res14/stock meme.png" alt="User logo">
+            <div class="account-detail">
+                <h3><b>Account Information</b></h3>
+                <p>Name: Purin Leuprasert</p>
+                Type: VIP Account
+            </div>
+        <div class="Bank">
+            <img src="ITFLab_res14/moneyv2.png" alt="money Logo">
+            <div class="Bank-detail">
+                <h3><b>Balance Information</b></h3>
+                <p>Current Account Balance : <input type="number" id="ACC-Balance" placeholder="จำนวนเงิน..."></p>
+                <p>Current Cash Balance : <input type="number" id="Cash-Balance" placeholder="จำนวนเงิน..."></p>
+                <button onclick="SetBalance()">Set Balance</button>
+            </div>
+        </div>
+        <div class="Option">
+            <img src="ITFLab_res14/money.png" alt="moneyv2 Logo">
+            <div class="Option-detail">
+                <h3><b>Bank Operation</b></h3>
+                <select id="operation">
+                    <option value="Deposit">Deposit</option>
+                    <option value="Withdraw">Withdraw</option>
+                </select>
+                <input type="number" name="amount" id="amount" placeholder="จำนวนเงิน...">
+                <p><button type="button" onclick="option()">proceed</button></p>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="log">
+        <h3><b>History</b></h3>
+        <textarea id="history" rows="6" cols="70" readonly></textarea>
+    </div>
+    <!-- <div class="Optiodn">
+        <h2></h2>
         Enter number: <input type="number" id="my input" value="0">
         <button onclick="add()">
             +1
         </button>
         <script src="script.js"></script>
-    </div>
+    </div> -->
 </body>
 </html>
